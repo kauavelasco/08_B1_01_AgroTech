@@ -1,0 +1,203 @@
+[
+  
+  {
+    "id": 1,
+    "nome": "Rex",
+    "especie": "Cachorro",
+    "raca": "Labrador Retriever",
+    "lote": "00001",
+    "peso": 28.5,
+    "sexo": "Macho",
+    "castrado": true,
+    "idade": 4,
+    "imagem": "",
+    "percentualAbate": 65,
+    "habitat": "Externo",
+    "dataCadastro": "2026-03-15",
+    "vacinas": [
+      { "nome": "Antirrábica", "aplicada": true },
+      { "nome": "V10", "aplicada": true },
+      { "nome": "Giárdia", "aplicada": false }
+    ],
+    "exercicios": [
+      { "data": "2026-03-15", "realizado": true },
+      { "data": "2026-03-16", "realizado": true }
+    ]
+  },
+
+  {
+    "id": 2,
+    "nome": "Luna",
+    "especie": "Cachorro",
+    "raca": "Bulldog Francês",
+    "lote": "00002",
+    "peso": 12.3,
+    "sexo": "Fêmea",
+    "castrado": false,
+    "idade": 2,
+    "imagem": "",
+    "percentualAbate": 40,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-16",
+    "vacinas": [
+      { "nome": "Antirrábica", "aplicada": true },
+      { "nome": "V8", "aplicada": true }
+    ],
+    "exercicios": [
+      { "data": "2026-03-16", "realizado": false }
+    ]
+  },
+
+  {
+    "id": 3,
+    "nome": "Simba",
+    "especie": "Gato",
+    "raca": "Siamês",
+    "lote": "00003",
+    "peso": 5.2,
+    "sexo": "Macho",
+    "castrado": true,
+    "idade": 3,
+    "imagem": "",
+    "percentualAbate": 20,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-14",
+    "vacinas": [
+      { "nome": "V4", "aplicada": true }
+    ],
+    "exercicios": []
+  },
+
+  {
+    "id": 4,
+    "nome": "Mimosa",
+    "especie": "Bovino",
+    "raca": "Holandesa",
+    "lote": "00004",
+    "peso": 450,
+    "sexo": "Fêmea",
+    "castrado": false,
+    "idade": 5,
+    "imagem": "",
+    "percentualAbate": 80,
+    "habitat": "Externo",
+    "dataCadastro": "2026-03-13",
+    "vacinas": [
+      { "nome": "Febre Aftosa", "aplicada": true }
+    ],
+    "exercicios": []
+  },
+
+  {
+    "id": 5,
+    "nome": "Trovão",
+    "especie": "Cavalo",
+    "raca": "Quarto de Milha",
+    "lote": "00005",
+    "peso": 380,
+    "sexo": "Macho",
+    "castrado": false,
+    "idade": 6,
+    "imagem": "",
+    "percentualAbate": 55,
+    "habitat": "Misto",
+    "dataCadastro": "2026-03-12",
+    "vacinas": [
+      { "nome": "Influenza Equina", "aplicada": true }
+    ],
+    "exercicios": [
+      { "data": "2026-03-16", "realizado": true }
+    ]
+  },
+
+  {
+    "id": 6,
+    "nome": "Algodão",
+    "especie": "Coelho",
+    "raca": "Angorá",
+    "lote": "00006",
+    "peso": 2.1,
+    "sexo": "Fêmea",
+    "castrado": false,
+    "idade": 1,
+    "imagem": "",
+    "percentualAbate": 10,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-11",
+    "vacinas": [],
+    "exercicios": []
+  },
+
+  {
+    "id": 7,
+    "nome": "Piu",
+    "especie": "Ave",
+    "raca": "Leghorn",
+    "lote": "00007",
+    "peso": 1.8,
+    "sexo": "Fêmea",
+    "castrado": false,
+    "idade": 2,
+    "imagem": "",
+    "percentualAbate": 30,
+    "habitat": "Externo",
+    "dataCadastro": "2026-03-10",
+    "vacinas": [],
+    "exercicios": []
+  },
+
+  {
+    "id": 8,
+    "nome": "Nemo",
+    "especie": "Peixe",
+    "raca": "Betta",
+    "lote": "00008",
+    "peso": 0.2,
+    "sexo": "Macho",
+    "castrado": false,
+    "idade": 1,
+    "imagem": "",
+    "percentualAbate": 5,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-09",
+    "vacinas": [],
+    "exercicios": []
+  },
+
+  {
+    "id": 9,
+    "nome": "Loro",
+    "especie": "Ave",
+    "raca": "Papagaio-do-Congo",
+    "lote": "00009",
+    "peso": 0.9,
+    "sexo": "Macho",
+    "castrado": false,
+    "idade": 7,
+    "imagem": "",
+    "percentualAbate": 15,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-08",
+    "vacinas": [],
+    "exercicios": []
+  },
+
+  {
+    "id": 10,
+    "nome": "Bolinha",
+    "especie": "Roedor",
+    "raca": "Sírio",
+    "lote": "00010",
+    "peso": 0.15,
+    "sexo": "Fêmea",
+    "castrado": false,
+    "idade": 1,
+    "imagem": "",
+    "percentualAbate": 5,
+    "habitat": "Interno",
+    "dataCadastro": "2026-03-07",
+    "vacinas": [],
+    "exercicios": []
+  }
+
+]

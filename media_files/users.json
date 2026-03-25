@@ -1,0 +1,23 @@
+[
+
+    {
+        "email": "user1@gmail.com",
+        "password": "123456"
+    },
+
+    {
+        "email": "user2@gmail.com",
+        "password": "senha123"
+    },
+
+    {
+        "email": "user3@gmail.com",
+        "password": "conta-000"
+    },
+
+    {
+        "email": "user4@gmail.com",
+        "password": "passe-zyzy1"
+    }
+    
+]
